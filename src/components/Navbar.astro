@@ -1,0 +1,56 @@
+---
+import { SITE, NAV } from '../config';
+const path = Astro.url.pathname;
+const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+---
+<header class="sticky top-0 z-50 border-b border-line bg-page/95 backdrop-blur">
+  <nav class="container-page flex h-16 items-center justify-between" aria-label="Main">
+    <a href="/" class="font-display text-2xl font-bold tracking-wide text-ink no-underline">
+      {SITE.name}<span class="text-accent">.</span>
+    </a>
+
+    <!-- Hamburger button: phones only -->
+    <button
+      id="nav-toggle"
+      type="button"
+      class="rounded-md p-2 text-ink hover:bg-surface2 md:hidden"
+      aria-expanded="false"
+      aria-controls="nav-menu"
+      aria-label="Toggle menu"
+    >
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+
+    <!-- Menu: dropdown on phones, inline row on md+ screens -->
+    <div
+      id="nav-menu"
+      class="hidden absolute inset-x-0 top-16 border-b border-line bg-page px-4 pb-4 md:static md:flex md:border-0 md:bg-transparent md:p-0"
+    >
+      <ul class="flex flex-col gap-1 md:flex-row md:gap-1">
+        {NAV.map((item) => (
+          <li>
+            <a
+              href={item.href}
+              aria-current={isActive(item.href) ? 'page' : undefined}
+              class="block rounded-md px-4 py-3 text-ink no-underline hover:bg-surface2 md:py-2 aria-[current=page]:font-semibold aria-[current=page]:text-accent"
+            >
+              {item.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<script>
+  const btn = document.getElementById('nav-toggle');
+  const menu = document.getElementById('nav-menu');
+  btn?.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!open));
+    menu?.classList.toggle('hidden', open);
+  });
+</script>
