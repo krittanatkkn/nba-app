@@ -1,0 +1,122 @@
+[
+  {
+    "id": 49262,
+    "name": "Al Horford",
+    "jersey": 20,
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-10-31T02:00:00.000Z"
+  },
+  {
+    "id": 70638137,
+    "name": "Brandin Podziemski",
+    "jersey": 2,
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-10-31T02:00:00.000Z"
+  },
+  {
+    "id": 65956667,
+    "name": "Brandon Williams",
+    "jersey": 12,
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-10-31T02:00:00.000Z"
+  },
+  {
+    "id": 65969357,
+    "name": "Charles Bassey",
+    "jersey": 28,
+    "position": "Forward",
+    "pos": "F",
+    "lastSeen": "2026-10-31T02:00:00.000Z"
+  },
+  {
+    "id": 60997607,
+    "name": "De'Anthony Melton",
+    "jersey": 8,
+    "position": "Forward",
+    "pos": "F",
+    "lastSeen": "2026-10-31T02:00:00.000Z"
+  },
+  {
+    "id": 99902,
+    "name": "Draymond Green",
+    "jersey": 23,
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-10-31T02:00:00.000Z"
+  },
+  {
+    "id": 47024612,
+    "name": "Gary Payton II",
+    "jersey": null,
+    "position": "Forward",
+    "pos": "F",
+    "lastSeen": "2026-10-31T02:00:00.000Z"
+  },
+  {
+    "id": 44865602,
+    "name": "Georges Niang",
+    "jersey": 32,
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-10-31T02:00:00.000Z"
+  },
+  {
+    "id": 70552007,
+    "name": "Graham Ike",
+    "jersey": 45,
+    "position": "Forward",
+    "pos": "F",
+    "lastSeen": "2026-10-29T00:00:00.000Z"
+  },
+  {
+    "id": 74964107,
+    "name": "Gui Santos",
+    "jersey": 15,
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-10-31T02:00:00.000Z"
+  },
+  {
+    "id": 66498302,
+    "name": "LJ Cryer",
+    "jersey": 18,
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-10-31T02:00:00.000Z"
+  },
+  {
+    "id": 73462802,
+    "name": "Malevy Leons",
+    "jersey": 33,
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-10-31T02:00:00.000Z"
+  },
+  {
+    "id": 60692,
+    "name": "Stephen Curry",
+    "jersey": 30,
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-10-31T02:00:00.000Z"
+  },
+  {
+    "id": 73459997,
+    "name": "Will Richard",
+    "jersey": 3,
+    "position": "Forward",
+    "pos": "F",
+    "lastSeen": "2026-10-31T02:00:00.000Z"
+  },
+  {
+    "id": 77637122,
+    "name": "Yaxel Lendeborg",
+    "jersey": 1,
+    "position": "Forward",
+    "pos": "F",
+    "lastSeen": "2026-10-31T02:00:00.000Z"
+  }
+]
