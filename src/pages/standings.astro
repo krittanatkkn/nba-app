@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Notice from '../components/Notice.astro';
+import StandingsTable from '../components/StandingsTable.astro';
+import { TEAM } from '../config';
+import { standingsToShow, conferenceName, meta } from '../lib/data';
+
+const tables = standingsToShow();
+const type = tables[0]?.seasonType ?? 'Regular Season';
+---
+<Base title="Standings" description="NBA standings by conference.">
+  <PageHeader title="Standings" subtitle={`${meta.label} ${type.toLowerCase()}, by conference.`} />
+
+  {tables.length === 0 ? (
+    <Notice>Standings will appear after the next data update.</Notice>
+  ) : (
+    tables.map((t) => (
+      <section class="mb-10" aria-labelledby={`c-${t.conference}`}>
+        <h2 id={`c-${t.conference}`} class="mb-3 text-3xl">{conferenceName(t.conference)}</h2>
+        <StandingsTable table={t} highlightId={TEAM.id} caption={`${conferenceName(t.conference)} standings`} />
+      </section>
+    ))
+  )}
+</Base>

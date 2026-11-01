@@ -11,8 +11,8 @@
   --color-line: #2e2e3a;      /* borders */
   --color-ink: #ffffff;       /* main text */
   --color-muted: #a1a1aa;     /* secondary text (light grey) */
-  --color-accent: #f97316;    /* basketball orange */
-  --color-accent-hover: #fb923c;
+    --color-accent: #fdb927;
+  --color-accent-hover: #fcd34d;
 
   --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;

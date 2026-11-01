@@ -1,0 +1,9 @@
+---
+interface Props { abbr: string; us?: boolean }
+const { abbr, us = false } = Astro.props;
+const size = abbr.length > 2 ? 'text-[11px]' : 'text-sm';
+---
+<span
+  aria-hidden="true"
+  class={`inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border font-bold ${size} ${us ? 'border-accent bg-accent text-page' : 'border-line bg-surface2 text-ink'}`}
+>{abbr}</span>

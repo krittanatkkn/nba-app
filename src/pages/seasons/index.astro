@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import Notice from '../../components/Notice.astro';
+import { meta, recordFor } from '../../lib/data';
+
+interface Archived {
+  season: number; label: string;
+  record: Record<string, { wins: number; losses: number }>;
+}
+const modules = import.meta.glob('../../../data/seasons/*.json', { eager: true, import: 'default' });
+const archives = (Object.values(modules) as Archived[]).sort((a, b) => b.season - a.season);
+const now = recordFor('regular');
+---
+<Base title="Seasons" description="Season-by-season record of the fan club's team.">
+  <PageHeader title="Seasons" subtitle="Finished seasons are saved here as a permanent record." />
+
+  <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <li class="card">
+      <p class="text-sm font-semibold uppercase tracking-wide text-accent">In progress</p>
+      <p class="font-display text-4xl">{meta.label}</p>
+      <p class="text-muted">Regular season so far: {now.w}–{now.l}</p>
+    </li>
+    {archives.map((a) => (
+      <li class="card">
+        <p class="text-sm font-semibold uppercase tracking-wide text-muted">Final</p>
+        <p class="font-display text-4xl">{a.label}</p>
+        <p class="text-muted">Regular season: {a.record?.regular?.wins ?? 0}–{a.record?.regular?.losses ?? 0}</p>
+      </li>
+    ))}
+  </ul>
+
+  {archives.length === 0 && (
+    <div class="mt-6"><Notice>No finished seasons are archived yet. This season will be saved here when it ends.</Notice></div>
+  )}
+</Base>

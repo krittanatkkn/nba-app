@@ -1,16 +1,19 @@
 export const SITE = {
-  name: 'EvezLun',                       // ← change to your real site name
-  tagline: 'NBA scores, standings & player stats',
+  name: 'EvezLun',  // change to your real site name
+  tagline: 'Golden State Warriors fan club: schedule, roster, standings & stats',
   url: 'https://evezlunsgsw.com',
-  disclaimer: 'Not affiliated with the NBA.',
+  disclaimer: 'Fan-made site. Not affiliated with the NBA or the Golden State Warriors.',
+  credit: 'Game data by Highlightly.',
 };
+
+export const TEAM = { id: 43, name: 'Golden State Warriors', short: 'Warriors', abbr: 'GS' };
 
 export const NAV = [
   { href: '/', label: 'Home' },
-  { href: '/scores', label: 'Scores' },
+  { href: '/schedule', label: 'Schedule' },
+  { href: '/roster', label: 'Roster' },
   { href: '/standings', label: 'Standings' },
-  { href: '/teams', label: 'Teams' },
-  { href: '/players', label: 'Players' },
+  { href: '/seasons', label: 'Seasons' },
   { href: '/dashboard', label: 'Dashboard' },
 ];
 

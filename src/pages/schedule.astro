@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHeader from '../components/PageHeader.astro';
+import GameCard from '../components/GameCard.astro';
+import Notice from '../components/Notice.astro';
+import LocalTime from '../components/LocalTime.astro';
+import { schedule, meta } from '../lib/data';
+
+const upcoming = schedule.filter((g) => g.status !== 'final');
+const results = schedule.filter((g) => g.status === 'final').reverse();
+const lastListed = schedule.length ? schedule[schedule.length - 1].date : null;
+---
+<Base title="Schedule" description="Golden State Warriors schedule and results.">
+  <PageHeader title="Schedule & results" subtitle={`${meta.label} season. Times are shown in your local time zone.`} />
+
+  <nav aria-label="On this page" class="mb-8 flex gap-4">
+    <a href="#upcoming">Upcoming</a>
+    <a href="#results">Results</a>
+  </nav>
+
+  <section id="upcoming" aria-labelledby="up-title">
+    <h2 id="up-title" class="mb-4 text-3xl">Upcoming</h2>
+    {upcoming.length === 0 ? (
+      <Notice>No upcoming games are listed right now.</Notice>
+    ) : (
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{upcoming.map((g) => <GameCard game={g} />)}</div>
+    )}
+    {lastListed && (
+      <p class="mt-4 text-sm text-muted">Games are listed through <LocalTime iso={lastListed} fmt="date" />. More appear as they are published.</p>
+    )}
+  </section>
+
+  <section id="results" class="mt-12" aria-labelledby="res-title">
+    <h2 id="res-title" class="mb-4 text-3xl">Results</h2>
+    {results.length === 0 ? (
+      <Notice>No finished games yet.</Notice>
+    ) : (
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{results.map((g) => <GameCard game={g} />)}</div>
+    )}
+  </section>
+</Base>

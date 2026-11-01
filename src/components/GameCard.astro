@@ -1,0 +1,35 @@
+---
+import { sideOf, resultOf } from '../lib/data';
+import type { Game } from '../lib/types';
+import LocalTime from './LocalTime.astro';
+import TeamBadge from './TeamBadge.astro';
+
+interface Props { game: Game }
+const { game } = Astro.props;
+const s = sideOf(game);
+const res = resultOf(game);
+const label = game.phase === 'preseason' ? 'Preseason' : game.phase === 'playoffs' ? 'Playoffs' : 'Regular season';
+---
+<article class="card flex flex-col gap-3">
+  <div class="flex flex-wrap items-center justify-between gap-x-3 text-sm">
+    <span class="font-semibold uppercase tracking-wide text-muted">{label}</span>
+    <LocalTime iso={game.date} class="text-muted" />
+  </div>
+  <div class="flex items-center gap-3">
+    <TeamBadge abbr={s.them.abbr} />
+    <div class="min-w-0 flex-1">
+      <p class="truncate text-lg font-semibold">{s.home ? 'vs' : 'at'} {s.them.name}</p>
+      <p class="text-sm text-muted">{s.home ? 'Home game' : 'Away game'}</p>
+    </div>
+    {game.status === 'final' && (
+      <p
+        class="text-right font-display text-3xl leading-none"
+        aria-label={`${res === 'W' ? 'Win' : 'Loss'}, ${s.ourScore} to ${s.theirScore}`}
+      >
+        <span class={res === 'W' ? 'text-accent' : 'text-muted'}>{res}</span>
+        {' '}{s.ourScore}–{s.theirScore}
+      </p>
+    )}
+    {game.status === 'other' && <p class="text-sm font-semibold text-accent">{game.statusText}</p>}
+  </div>
+</article>

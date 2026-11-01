@@ -1,0 +1,25 @@
+---
+interface Props { iso: string; fmt?: 'full' | 'date' | 'time'; class?: string }
+const { iso, fmt = 'full', class: cls } = Astro.props;
+
+const OPTS: Record<string, Intl.DateTimeFormatOptions> = {
+  full: { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' },
+  date: { weekday: 'short', month: 'short', day: 'numeric' },
+  time: { hour: 'numeric', minute: '2-digit', timeZoneName: 'short' },
+};
+const opts = OPTS[fmt];
+// Fallback shown before the script runs, or with JavaScript off: Pacific Time
+const fallback = new Intl.DateTimeFormat('en-US', { ...opts, timeZone: 'America/Los_Angeles' }).format(new Date(iso));
+---
+<time datetime={iso} data-local data-opts={JSON.stringify(opts)} class={cls}>{fallback}</time>
+
+<script>
+  document.querySelectorAll<HTMLElement>('time[data-local]').forEach((el) => {
+    try {
+      const opts = JSON.parse(el.dataset.opts ?? '{}');
+      el.textContent = new Intl.DateTimeFormat(undefined, opts).format(new Date(el.getAttribute('datetime') ?? ''));
+    } catch {
+      /* keep the fallback text */
+    }
+  });
+</script>

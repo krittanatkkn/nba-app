@@ -1,0 +1,52 @@
+---
+import type { StandingTable } from '../lib/types';
+
+interface Props { table: StandingTable; caption: string; highlightId?: number; limit?: number }
+const { table, caption, highlightId, limit } = Astro.props;
+
+let rows = table.teams;
+if (limit) {
+  rows = table.teams.slice(0, limit);
+  const me = table.teams.find((t) => t.id === highlightId);
+  if (me && !rows.includes(me)) rows = [...rows, me]; // always show our team
+}
+const pct = (v: number | null) => (v === null ? '–' : v.toFixed(3).replace(/^0/, ''));
+---
+<div class="overflow-x-auto rounded-xl border border-line">
+  <table class="w-full min-w-[20rem] text-left text-sm">
+    <caption class="sr-only">{caption}</caption>
+    <thead class="bg-surface text-muted">
+      <tr>
+        <th scope="col" class="px-3 py-2">#</th>
+        <th scope="col" class="px-3 py-2">Team</th>
+        <th scope="col" class="px-3 py-2 text-right">W</th>
+        <th scope="col" class="px-3 py-2 text-right">L</th>
+        <th scope="col" class="hidden px-3 py-2 text-right sm:table-cell">PCT</th>
+        <th scope="col" class="hidden px-3 py-2 text-right sm:table-cell">GB</th>
+        <th scope="col" class="px-3 py-2 text-right">Streak</th>
+        <th scope="col" class="hidden px-3 py-2 text-right md:table-cell">Last 10</th>
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map((t) => {
+        const mine = t.id === highlightId;
+        return (
+          <tr class={`border-t border-line ${mine ? 'bg-surface2 font-semibold' : ''}`}>
+            <td class={`px-3 py-2 ${mine ? 'border-l-4 border-accent' : ''}`}>{t.position ?? '–'}</td>
+            <td class="px-3 py-2">
+              <span class="sm:hidden">{t.abbr}</span>
+              <span class="hidden sm:inline">{t.name}</span>
+              {mine && <span class="sr-only"> (our team)</span>}
+            </td>
+            <td class="px-3 py-2 text-right">{t.wins ?? '–'}</td>
+            <td class="px-3 py-2 text-right">{t.losses ?? '–'}</td>
+            <td class="hidden px-3 py-2 text-right sm:table-cell">{pct(t.pct)}</td>
+            <td class="hidden px-3 py-2 text-right sm:table-cell">{t.gamesBack ?? '–'}</td>
+            <td class="px-3 py-2 text-right">{t.streak ?? '–'}</td>
+            <td class="hidden px-3 py-2 text-right md:table-cell">{t.last10 ?? '–'}</td>
+          </tr>
+        );
+      })}
+    </tbody>
+  </table>
+</div>

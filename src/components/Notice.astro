@@ -1,0 +1,12 @@
+---
+interface Props {
+  kind?: 'error' | 'warning' | 'info';
+  title?: string;
+}
+const { kind = 'info', title } = Astro.props;
+const border = { error: 'border-l-red-400', warning: 'border-l-accent', info: 'border-l-line' }[kind];
+---
+<div role={kind === 'error' ? 'alert' : 'status'} class={`card border-l-4 ${border}`}>
+  {title && <p class="font-semibold">{title}</p>}
+  <p class="text-muted"><slot /></p>
+</div>

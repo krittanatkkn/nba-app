@@ -1,0 +1,59 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import Notice from '../../components/Notice.astro';
+import LocalTime from '../../components/LocalTime.astro';
+import { roster, statsFor, meta } from '../../lib/data';
+
+export function getStaticPaths() {
+  return roster.map((p) => ({ params: { id: String(p.id) }, props: { player: p } }));
+}
+
+const { player } = Astro.props;
+const s = statsFor(player.id);
+const blocks = [
+  { label: 'Regular season', st: s.regular },
+  { label: 'Preseason', st: s.preseason },
+  { label: 'Playoffs', st: s.playoffs },
+].filter((b) => b.st);
+const val = (v: number | null | undefined, suffix = '') => (v === null || v === undefined ? '–' : `${v}${suffix}`);
+---
+<Base title={player.name} description={`${player.name} season stats.`}>
+  <PageHeader
+    title={player.name}
+    subtitle={`#${player.jersey ?? '–'} · ${player.position ?? 'Position not listed'}`}
+  />
+
+  {blocks.length === 0 && <Notice>No games played yet this season.</Notice>}
+
+  {blocks.map(({ label, st }) => st && (
+    <section class="mb-10" aria-labelledby={`h-${label}`}>
+      <h2 id={`h-${label}`} class="text-3xl">{label}</h2>
+      <p class="text-sm text-muted">{st.gp} games played · per-game averages</p>
+      <dl class="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+        {[
+          ['Minutes', val(st.avg.min)],
+          ['Points', val(st.avg.pts)],
+          ['Rebounds', val(st.avg.reb)],
+          ['Assists', val(st.avg.ast)],
+          ['Steals', val(st.avg.stl)],
+          ['Blocks', val(st.avg.blk)],
+          ['Turnovers', val(st.avg.tov)],
+          ['FG %', val(st.avg.fgPct, '%')],
+          ['3PT %', val(st.avg.tpPct, '%')],
+          ['FT %', val(st.avg.ftPct, '%')],
+        ].map(([k, v]) => (
+          <div class="card">
+            <dt class="text-sm text-muted">{k}</dt>
+            <dd class="font-display text-4xl">{v}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  ))}
+
+  <p class="text-sm text-muted">
+    Unofficial averages calculated from game box scores. Updated <LocalTime iso={meta.updatedAt} />.
+  </p>
+  <p class="mt-4"><a href="/roster">← Back to roster</a></p>
+</Base>
