@@ -1,0 +1,131 @@
+---
+import Notice from './Notice.astro';
+
+interface Props {
+  embedUrl: string;
+  openUrl: string;
+  title: string;
+  aspect?: string;
+  clickToLoad?: boolean;
+}
+const { embedUrl: rawEmbed, openUrl, title, aspect = '4 / 3', clickToLoad = false } = Astro.props;
+
+// If someone pastes the whole iframe code, pull out just the src="..." address
+const embedUrl = rawEmbed.match(/src="([^"]+)"/)?.[1] ?? rawEmbed.trim();
+
+// Google's tool has two names (the old one is still used in embed codes)
+const GOOGLE_HOSTS = ['lookerstudio.google.com', 'datastudio.google.com'];
+const isGoogleReport = (url: string, pathPrefix: string) => {
+  try {
+    const u = new URL(url);
+    return u.protocol === 'https:' && GOOGLE_HOSTS.includes(u.hostname) && u.pathname.startsWith(pathPrefix);
+  } catch {
+    return false;
+  }
+};
+const valid = isGoogleReport(embedUrl, '/embed/');
+const openOk = isGoogleReport(openUrl, '/');
+---
+{!valid ? (
+  <Notice kind="warning" title="Dashboard coming soon">
+    The dashboard has not been connected yet. Add its embed link in <code>src/config.ts</code>.
+  </Notice>
+) : (
+  <div data-embed data-src={embedUrl} data-click={clickToLoad ? '1' : '0'}>
+    <div
+      class="relative w-full overflow-hidden rounded-xl border border-line bg-surface"
+      style={`aspect-ratio: ${aspect}; min-height: 20rem;`}
+    >
+      <iframe
+        title={title}
+        class="absolute inset-0 h-full w-full border-0"
+        allowfullscreen
+        referrerpolicy="strict-origin-when-cross-origin"
+        sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"
+      ></iframe>
+
+      {clickToLoad && (
+        <div data-gate class="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-surface p-6 text-center">
+          <p class="max-w-md text-muted">
+            This report is hosted by Google Looker Studio. Loading it connects your browser to Google, which may set cookies.
+            See our <a href="/privacy">privacy page</a>.
+          </p>
+          <button type="button" data-start class="btn">Load dashboard</button>
+        </div>
+      )}
+
+      <div
+        data-loading
+        hidden={clickToLoad}
+        role="status"
+        aria-live="polite"
+        class="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-surface"
+      >
+        <span class="h-10 w-10 animate-spin rounded-full border-4 border-line border-t-accent" aria-hidden="true"></span>
+        <p class="text-muted">Loading dashboard…</p>
+      </div>
+    </div>
+
+    <p data-slow hidden role="status" class="mt-3 text-muted">
+      Still loading… If nothing appears,
+      {openOk ? <a href={openUrl} target="_blank" rel="noopener noreferrer">open the dashboard in a new tab</a> : <span>try refreshing the page</span>}.
+    </p>
+
+    {openOk && (
+      <p class="mt-3 text-sm text-muted">
+        Trouble viewing?
+        <a href={openUrl} target="_blank" rel="noopener noreferrer">
+          Open the dashboard in Looker Studio<span class="sr-only"> (opens in a new tab)</span>
+        </a>.
+      </p>
+    )}
+
+    <noscript>
+      <p class="mt-3 text-muted">
+        JavaScript is needed to show the dashboard here.
+        {openOk && <a href={openUrl}>Open it directly in Looker Studio</a>}
+      </p>
+    </noscript>
+  </div>
+)}
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-embed]').forEach((root) => {
+    const src = root.dataset.src ?? '';
+    const frame = root.querySelector<HTMLIFrameElement>('iframe');
+    const loading = root.querySelector<HTMLElement>('[data-loading]');
+    const gate = root.querySelector<HTMLElement>('[data-gate]');
+    const slow = root.querySelector<HTMLElement>('[data-slow]');
+    if (!frame || !loading || !slow) return;
+
+    let started = false;
+    let timer: number | undefined;
+
+    frame.addEventListener('load', () => {
+      if (!frame.getAttribute('src')) return; // ignore the empty frame's own load
+      window.clearTimeout(timer);
+      loading.hidden = true;
+      slow.hidden = true;
+    });
+
+    const start = () => {
+      if (started) return;
+      started = true;
+      if (gate) gate.hidden = true;
+      loading.hidden = false;
+      timer = window.setTimeout(() => { slow.hidden = false; }, 12000);
+      frame.src = src;
+    };
+
+    if (root.dataset.click === '1') {
+      root.querySelector('[data-start]')?.addEventListener('click', start);
+    } else if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        if (entries.some((e) => e.isIntersecting)) { io.disconnect(); start(); }
+      }, { rootMargin: '200px' });
+      io.observe(root);
+    } else {
+      start();
+    }
+  });
+</script>

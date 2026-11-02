@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHeader from '../components/PageHeader.astro';
+import { SITE, CONTACT } from '../config';
+---
+<Base title="Privacy" description={`How ${SITE.name} handles your information.`}>
+  <PageHeader title="Privacy" subtitle="Last updated 2 November 2026." />
+  <div class="prose-lite">
+    <h2>The short version</h2>
+    <p>
+      {SITE.name} has no accounts, no sign-up forms, and no comments. It does not set its own cookies
+      and does not track you across other sites.
+    </p>
+
+    <h2>Hosting</h2>
+    <p>
+      The site is delivered through a hosting and network provider. Like any website, it receives standard technical
+      information with each visit (such as your IP address and browser type) to deliver pages and protect against abuse.
+    </p>
+
+    <h2>Dashboards (Google Looker Studio)</h2>
+    <p>
+      Our dashboards are hosted by Google Looker Studio. They load only after you choose “Load dashboard”.
+      Once loaded, your browser connects to Google, which may set cookies and collect usage information under
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s privacy policy<span class="sr-only"> (opens in a new tab)</span></a>.
+    </p>
+
+    <h2>Facebook links</h2>
+    <p>
+      Fan-club posts link to Facebook. We do not load Facebook scripts on this site. Once you open a Facebook link,
+      Facebook’s own policies apply.
+    </p>
+
+    <h2>Analytics</h2>
+    <p>This site does not currently use analytics. If we add privacy-friendly analytics, we will describe it here first.</p>
+
+    <h2>Contacting us</h2>
+    <p>
+      If you email or message us, we receive your email address and message, and use them only to reply.
+      {CONTACT.email.includes('@') ? <>You can reach us at <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>.</> : <>See the <a href="/contact">contact page</a>.</>}
+    </p>
+
+    <h2>Changes</h2>
+    <p>If this page changes, the date at the top will change too.</p>
+  </div>
+</Base>

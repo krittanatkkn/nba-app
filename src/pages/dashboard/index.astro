@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';
+import DashboardView from '../../components/DashboardView.astro';
+import { DASHBOARD } from '../../config';
+
+const first = DASHBOARD.pages[0];
+---
+<Base
+  title={first?.title ?? 'Dashboard'}
+  description={first?.description ?? 'Interactive Golden State Warriors stats dashboards.'}
+>
+  <DashboardView slug={first?.slug ?? ''} />
+</Base>

@@ -96,3 +96,17 @@
   }
   .skip-link:focus { top: 0.5rem; }
 }
+
+@layer base {
+  /* Plain text links (written without a class) get a visible link style */
+  main a:not([class]) { color: var(--color-accent); text-decoration: underline; }
+  main a:not([class]):hover { color: var(--color-accent-hover); }
+}
+
+@layer components {
+  .prose-lite { max-width: 65ch; }
+  .prose-lite > * + * { margin-top: 1rem; }
+  .prose-lite h2 { margin-top: 2rem; font-size: 1.875rem; }
+  .prose-lite ul { list-style: disc; padding-left: 1.25rem; }
+  .prose-lite li + li { margin-top: 0.25rem; }
+}

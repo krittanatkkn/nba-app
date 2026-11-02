@@ -1,0 +1,31 @@
+---
+import PageHeader from './PageHeader.astro';
+import LookerEmbed from './LookerEmbed.astro';
+import DashboardTabs from './DashboardTabs.astro';
+import Notice from './Notice.astro';
+import { DASHBOARD } from '../config';
+
+interface Props { slug: string }
+const { slug } = Astro.props;
+const page = DASHBOARD.pages.find((p) => p.slug === slug) ?? DASHBOARD.pages[0];
+---
+{!page ? (
+  <>
+    <PageHeader title="Dashboards" />
+    <Notice kind="warning" title="Dashboards coming soon">
+      Add them in <code>src/config.ts</code>.
+    </Notice>
+  </>
+) : (
+  <>
+    {DASHBOARD.pages.length > 1 && <DashboardTabs current={page.slug} />}
+    <PageHeader title={page.title ?? page.label} subtitle={page.description} />
+    <LookerEmbed
+      embedUrl={page.embedUrl}
+      openUrl={page.openUrl}
+      title={page.title ?? page.label}
+      aspect={page.aspect ?? DASHBOARD.aspect}
+      clickToLoad={DASHBOARD.clickToLoad}
+    />
+  </>
+)}

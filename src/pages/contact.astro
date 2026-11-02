@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Notice from '../components/Notice.astro';
+import { SITE, CONTACT } from '../config';
+
+const hasEmail = CONTACT.email.includes('@');
+const hasFacebook = CONTACT.facebookUrl.startsWith('https://');
+---
+<Base title="Contact" description={`Contact the ${SITE.name} fan club.`}>
+  <PageHeader title="Contact" subtitle="Questions, corrections, or ideas? We’d like to hear from you." />
+  <div class="prose-lite">
+    {hasEmail || hasFacebook ? (
+      <ul>
+        {hasEmail && <li>Email: <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></li>}
+        {hasFacebook && (
+          <li>
+            Facebook: <a href={CONTACT.facebookUrl} target="_blank" rel="noopener noreferrer">our fan-club page<span class="sr-only"> (opens in a new tab)</span></a>
+          </li>
+        )}
+      </ul>
+    ) : (
+      <Notice>Contact details are coming soon.</Notice>
+    )}
+    <p>If you spotted a wrong score or stat, tell us the game date and what looks off, and we will check it.</p>
+  </div>
+</Base>

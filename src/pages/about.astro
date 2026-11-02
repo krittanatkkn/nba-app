@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHeader from '../components/PageHeader.astro';
+import { SITE } from '../config';
+---
+<Base title="About" description={`About the ${SITE.name} fan club website.`}>
+  <PageHeader title={`About ${SITE.name}`} subtitle="A fan-made home for Golden State Warriors fans." />
+  <div class="prose-lite">
+    <p>
+      {SITE.name} is an independent fan club website. <!-- EDIT: add your own story here: who you are, why you started it. -->
+    </p>
+
+    <h2>What you’ll find here</h2>
+    <ul>
+      <li>The schedule, results, and standings, shown in your local time</li>
+      <li>The current roster, with season averages for each player</li>
+      <li>Interactive dashboards of our own, built with Looker Studio</li>
+      <li>Highlights from the fan club’s Facebook page</li>
+    </ul>
+
+    <h2>How the numbers work</h2>
+    <p>
+      Schedule, scores, and standings come from the Highlightly sports data service. Player averages are calculated by us
+      from game box scores, so they are unofficial and can differ slightly from other sources. The site updates regularly,
+      so a score can take a little while to appear after a game ends.
+    </p>
+    <p>Spotted something wrong? Please <a href="/contact">let us know</a>.</p>
+  </div>
+</Base>

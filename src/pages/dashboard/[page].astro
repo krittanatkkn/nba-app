@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import DashboardView from '../../components/DashboardView.astro';
+import { DASHBOARD } from '../../config';
+
+export function getStaticPaths() {
+  // The first dashboard lives at /dashboard, so it is skipped here
+  return DASHBOARD.pages.slice(1).map((p) => ({
+    params: { page: p.slug },
+    props: { title: p.title ?? p.label, description: p.description },
+  }));
+}
+
+const { page } = Astro.params;
+const { title, description } = Astro.props;
+---
+<Base title={title} description={description ?? 'Interactive Golden State Warriors stats dashboard.'}>
+  <DashboardView slug={page ?? ''} />
+</Base>

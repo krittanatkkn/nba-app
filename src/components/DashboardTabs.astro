@@ -1,0 +1,22 @@
+---
+import { DASHBOARD } from '../config';
+
+interface Props { current: string }
+const { current } = Astro.props;
+const hrefFor = (i: number, slug: string) => (i === 0 ? '/dashboard' : `/dashboard/${slug}`);
+---
+<nav aria-label="Dashboard sections" class="mb-6 overflow-x-auto p-1">
+  <ul class="flex gap-2 whitespace-nowrap">
+    {DASHBOARD.pages.map((p, i) => (
+      <li>
+        <a
+          href={hrefFor(i, p.slug)}
+          aria-current={p.slug === current ? 'page' : undefined}
+          class="block rounded-full border border-line px-4 py-2 text-ink no-underline hover:bg-surface2 aria-[current=page]:border-accent aria-[current=page]:bg-accent aria-[current=page]:font-semibold aria-[current=page]:text-page"
+        >
+          {p.label}
+        </a>
+      </li>
+    ))}
+  </ul>
+</nav>

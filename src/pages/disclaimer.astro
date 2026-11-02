@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHeader from '../components/PageHeader.astro';
+import { SITE } from '../config';
+---
+<Base title="Disclaimer" description={`${SITE.name} is an unofficial fan website.`}>
+  <PageHeader title="Disclaimer" subtitle="Please read this before relying on anything on this site." />
+  <div class="prose-lite">
+    <h2>Not affiliated</h2>
+    <p>
+      {SITE.name} is a fan-made website. It is not affiliated with, endorsed by, or sponsored by the NBA,
+      the Golden State Warriors, or any other team or league.
+    </p>
+    <p>
+      The names “NBA” and “Golden State Warriors” and related names are trademarks of their respective owners.
+      They are used here only to identify the league and team. This site does not use team logos.
+    </p>
+
+    <h2>Accuracy of information</h2>
+    <p>
+      Scores, schedules, standings, and statistics come from a third-party data provider and may be delayed,
+      incomplete, or wrong. Player averages are our own calculations from box scores and are unofficial.
+      For official information, check the league and team websites.
+    </p>
+
+    <h2>No betting advice</h2>
+    <p>Nothing on this site is betting, gambling, or financial advice.</p>
+
+    <h2>Other websites</h2>
+    <p>
+      Links to Facebook, Google Looker Studio, and other sites lead to services we don’t control. Their own terms
+      and privacy policies apply there.
+    </p>
+  </div>
+</Base>
