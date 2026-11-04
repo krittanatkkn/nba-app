@@ -352,10 +352,10 @@
   {
     "id": 1549530,
     "date": "2026-11-02T01:30:00.000Z",
-    "status": "scheduled",
-    "statusText": "Scheduled",
+    "status": "final",
+    "statusText": "Finished",
     "phase": "regular",
-    "period": 0,
+    "period": 4,
     "clock": 0,
     "home": {
       "id": 43,
@@ -369,19 +369,29 @@
       "short": "Clippers",
       "abbr": "LAC"
     },
-    "homeScore": null,
-    "awayScore": null,
-    "homeQuarters": [],
-    "awayQuarters": []
+    "homeScore": 124,
+    "awayScore": 112,
+    "homeQuarters": [
+      29,
+      34,
+      29,
+      32
+    ],
+    "awayQuarters": [
+      37,
+      20,
+      28,
+      27
+    ]
   },
   {
     "id": 1549866,
     "date": "2026-11-03T03:00:00.000Z",
-    "status": "scheduled",
-    "statusText": "Scheduled",
+    "status": "final",
+    "statusText": "Finished",
     "phase": "regular",
-    "period": 0,
-    "clock": 0,
+    "period": 4,
+    "clock": 720,
     "home": {
       "id": 43,
       "name": "Golden State Warriors",
@@ -394,10 +404,20 @@
       "short": "Suns",
       "abbr": "PHX"
     },
-    "homeScore": null,
-    "awayScore": null,
-    "homeQuarters": [],
-    "awayQuarters": []
+    "homeScore": 116,
+    "awayScore": 113,
+    "homeQuarters": [
+      19,
+      32,
+      42,
+      23
+    ],
+    "awayQuarters": [
+      31,
+      26,
+      36,
+      20
+    ]
   },
   {
     "id": 1552499,

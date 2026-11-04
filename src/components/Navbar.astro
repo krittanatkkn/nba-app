@@ -43,6 +43,14 @@ const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWit
       </ul>
     </div>
   </nav>
+  <noscript>
+    <style is:inline>
+      @media (max-width: 767px) {
+        #nav-menu { display: block !important; }
+        #nav-toggle { display: none !important; }
+      }
+    </style>
+  </noscript>
 </header>
 
 <script>

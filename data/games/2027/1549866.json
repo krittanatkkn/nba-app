@@ -1,0 +1,848 @@
+{
+  "id": 1549866,
+  "date": "2026-11-03T03:00:00.000Z",
+  "box": {
+    "43": [
+      {
+        "id": 99902,
+        "name": "Draymond Green",
+        "jersey": 23,
+        "s": {
+          "min": 17,
+          "pts": 4,
+          "fgm": 1,
+          "fga": 2,
+          "tpm": 0,
+          "tpa": 0,
+          "ftm": 2,
+          "fta": 2,
+          "reb": 4,
+          "ast": 2,
+          "tov": 1,
+          "stl": 1,
+          "blk": 0,
+          "oreb": 1,
+          "dreb": 3,
+          "pf": 1,
+          "pm": -6
+        }
+      },
+      {
+        "id": 77637122,
+        "name": "Yaxel Lendeborg",
+        "jersey": 1,
+        "s": {
+          "min": 29,
+          "pts": 16,
+          "fgm": 3,
+          "fga": 10,
+          "tpm": 2,
+          "tpa": 6,
+          "ftm": 8,
+          "fta": 9,
+          "reb": 5,
+          "ast": 5,
+          "tov": 2,
+          "stl": 1,
+          "blk": 1,
+          "oreb": 2,
+          "dreb": 3,
+          "pf": 4,
+          "pm": -11
+        }
+      },
+      {
+        "id": 60692,
+        "name": "Stephen Curry",
+        "jersey": 30,
+        "s": {
+          "min": 33,
+          "pts": 34,
+          "fgm": 9,
+          "fga": 21,
+          "tpm": 5,
+          "tpa": 13,
+          "ftm": 11,
+          "fta": 12,
+          "reb": 6,
+          "ast": 7,
+          "tov": 3,
+          "stl": 1,
+          "blk": 0,
+          "oreb": 1,
+          "dreb": 5,
+          "pf": 2,
+          "pm": 21
+        }
+      },
+      {
+        "id": 70638137,
+        "name": "Brandin Podziemski",
+        "jersey": 2,
+        "s": {
+          "min": 33,
+          "pts": 20,
+          "fgm": 7,
+          "fga": 15,
+          "tpm": 3,
+          "tpa": 8,
+          "ftm": 3,
+          "fta": 4,
+          "reb": 3,
+          "ast": 2,
+          "tov": 3,
+          "stl": 1,
+          "blk": 0,
+          "oreb": 1,
+          "dreb": 2,
+          "pf": 2,
+          "pm": -4
+        }
+      },
+      {
+        "id": 73459997,
+        "name": "Will Richard",
+        "jersey": 3,
+        "s": {
+          "min": 28,
+          "pts": 6,
+          "fgm": 2,
+          "fga": 7,
+          "tpm": 2,
+          "tpa": 5,
+          "ftm": 0,
+          "fta": 0,
+          "reb": 5,
+          "ast": 0,
+          "tov": 1,
+          "stl": 0,
+          "blk": 1,
+          "oreb": 2,
+          "dreb": 3,
+          "pf": 3,
+          "pm": -17
+        }
+      },
+      {
+        "id": 44865602,
+        "name": "Georges Niang",
+        "jersey": 32,
+        "s": {
+          "min": 22,
+          "pts": 13,
+          "fgm": 5,
+          "fga": 6,
+          "tpm": 1,
+          "tpa": 2,
+          "ftm": 2,
+          "fta": 3,
+          "reb": 4,
+          "ast": 3,
+          "tov": 0,
+          "stl": 0,
+          "blk": 0,
+          "oreb": 1,
+          "dreb": 3,
+          "pf": 1,
+          "pm": 20
+        }
+      },
+      {
+        "id": 70552007,
+        "name": "Graham Ike",
+        "jersey": 45,
+        "s": {
+          "min": 7,
+          "pts": 0,
+          "fgm": 0,
+          "fga": 0,
+          "tpm": 0,
+          "tpa": 0,
+          "ftm": 0,
+          "fta": 0,
+          "reb": 0,
+          "ast": 0,
+          "tov": 0,
+          "stl": 0,
+          "blk": 0,
+          "oreb": 0,
+          "dreb": 0,
+          "pf": 0,
+          "pm": -1
+        }
+      },
+      {
+        "id": 65969357,
+        "name": "Charles Bassey",
+        "jersey": 28,
+        "s": {
+          "min": 23,
+          "pts": 19,
+          "fgm": 7,
+          "fga": 10,
+          "tpm": 0,
+          "tpa": 0,
+          "ftm": 5,
+          "fta": 6,
+          "reb": 8,
+          "ast": 1,
+          "tov": 1,
+          "stl": 0,
+          "blk": 0,
+          "oreb": 3,
+          "dreb": 5,
+          "pf": 4,
+          "pm": 10
+        }
+      },
+      {
+        "id": 47024612,
+        "name": "Gary Payton II",
+        "jersey": 0,
+        "s": {
+          "min": 20,
+          "pts": 2,
+          "fgm": 1,
+          "fga": 3,
+          "tpm": 0,
+          "tpa": 2,
+          "ftm": 0,
+          "fta": 0,
+          "reb": 2,
+          "ast": 1,
+          "tov": 2,
+          "stl": 1,
+          "blk": 0,
+          "oreb": 0,
+          "dreb": 2,
+          "pf": 4,
+          "pm": 3
+        }
+      },
+      {
+        "id": 60997607,
+        "name": "De'Anthony Melton",
+        "jersey": 8,
+        "s": {
+          "min": 28,
+          "pts": 2,
+          "fgm": 1,
+          "fga": 9,
+          "tpm": 0,
+          "tpa": 5,
+          "ftm": 0,
+          "fta": 1,
+          "reb": 7,
+          "ast": 2,
+          "tov": 0,
+          "stl": 2,
+          "blk": 0,
+          "oreb": 1,
+          "dreb": 6,
+          "pf": 2,
+          "pm": 0
+        }
+      },
+      {
+        "id": 66498302,
+        "name": "LJ Cryer",
+        "jersey": 18,
+        "s": {
+          "min": 1,
+          "pts": 0,
+          "fgm": 0,
+          "fga": 1,
+          "tpm": 0,
+          "tpa": 1,
+          "ftm": 0,
+          "fta": 0,
+          "reb": 0,
+          "ast": 0,
+          "tov": 0,
+          "stl": 0,
+          "blk": 0,
+          "oreb": 0,
+          "dreb": 0,
+          "pf": 0,
+          "pm": 0
+        }
+      },
+      {
+        "id": 73462802,
+        "name": "Malevy Leons",
+        "jersey": 33,
+        "s": {
+          "min": 0,
+          "pts": 0,
+          "fgm": 0,
+          "fga": 0,
+          "tpm": 0,
+          "tpa": 0,
+          "ftm": 0,
+          "fta": 0,
+          "reb": 0,
+          "ast": 0,
+          "tov": 0,
+          "stl": 0,
+          "blk": 0,
+          "oreb": 0,
+          "dreb": 0,
+          "pf": 0,
+          "pm": 0
+        }
+      },
+      {
+        "id": 65956667,
+        "name": "Brandon Williams",
+        "jersey": 12,
+        "s": {
+          "min": 0,
+          "pts": 0,
+          "fgm": 0,
+          "fga": 0,
+          "tpm": 0,
+          "tpa": 0,
+          "ftm": 0,
+          "fta": 0,
+          "reb": 0,
+          "ast": 0,
+          "tov": 0,
+          "stl": 0,
+          "blk": 0,
+          "oreb": 0,
+          "dreb": 0,
+          "pf": 0,
+          "pm": 0
+        }
+      }
+    ],
+    "46": [
+      {
+        "id": 47333957,
+        "name": "Dillon Brooks",
+        "jersey": 3,
+        "s": {
+          "min": 34,
+          "pts": 18,
+          "fgm": 5,
+          "fga": 8,
+          "tpm": 2,
+          "tpa": 2,
+          "ftm": 6,
+          "fta": 7,
+          "reb": 8,
+          "ast": 4,
+          "tov": 4,
+          "stl": 0,
+          "blk": 0,
+          "oreb": 1,
+          "dreb": 7,
+          "pf": 4,
+          "pm": -13
+        }
+      },
+      {
+        "id": 60996812,
+        "name": "Miles Bridges",
+        "jersey": 22,
+        "s": {
+          "min": 35,
+          "pts": 21,
+          "fgm": 7,
+          "fga": 14,
+          "tpm": 3,
+          "tpa": 5,
+          "ftm": 4,
+          "fta": 5,
+          "reb": 6,
+          "ast": 3,
+          "tov": 1,
+          "stl": 4,
+          "blk": 1,
+          "oreb": 1,
+          "dreb": 5,
+          "pf": 1,
+          "pm": 1
+        }
+      },
+      {
+        "id": 78056342,
+        "name": "Khaman Maluach",
+        "jersey": 10,
+        "s": {
+          "min": 13,
+          "pts": 5,
+          "fgm": 2,
+          "fga": 3,
+          "tpm": 0,
+          "tpa": 0,
+          "ftm": 1,
+          "fta": 2,
+          "reb": 2,
+          "ast": 0,
+          "tov": 0,
+          "stl": 1,
+          "blk": 1,
+          "oreb": 0,
+          "dreb": 2,
+          "pf": 2,
+          "pm": -1
+        }
+      },
+      {
+        "id": 47043962,
+        "name": "Devin Booker",
+        "jersey": 15,
+        "s": {
+          "min": 35,
+          "pts": 26,
+          "fgm": 8,
+          "fga": 18,
+          "tpm": 2,
+          "tpa": 4,
+          "ftm": 8,
+          "fta": 8,
+          "reb": 3,
+          "ast": 5,
+          "tov": 2,
+          "stl": 0,
+          "blk": 0,
+          "oreb": 0,
+          "dreb": 3,
+          "pf": 6,
+          "pm": -18
+        }
+      },
+      {
+        "id": 66559727,
+        "name": "Jalen Green",
+        "jersey": 4,
+        "s": {
+          "min": 36,
+          "pts": 11,
+          "fgm": 5,
+          "fga": 14,
+          "tpm": 0,
+          "tpa": 4,
+          "ftm": 1,
+          "fta": 6,
+          "reb": 8,
+          "ast": 8,
+          "tov": 4,
+          "stl": 2,
+          "blk": 2,
+          "oreb": 3,
+          "dreb": 5,
+          "pf": 2,
+          "pm": 4
+        }
+      },
+      {
+        "id": 69016412,
+        "name": "Oso Ighodaro",
+        "jersey": 11,
+        "s": {
+          "min": 24,
+          "pts": 14,
+          "fgm": 6,
+          "fga": 6,
+          "tpm": 0,
+          "tpa": 0,
+          "ftm": 2,
+          "fta": 2,
+          "reb": 2,
+          "ast": 2,
+          "tov": 3,
+          "stl": 0,
+          "blk": 1,
+          "oreb": 0,
+          "dreb": 2,
+          "pf": 5,
+          "pm": -4
+        }
+      },
+      {
+        "id": 73331942,
+        "name": "Ryan Dunn",
+        "jersey": 0,
+        "s": {
+          "min": 10,
+          "pts": 5,
+          "fgm": 2,
+          "fga": 5,
+          "tpm": 1,
+          "tpa": 2,
+          "ftm": 0,
+          "fta": 0,
+          "reb": 3,
+          "ast": 1,
+          "tov": 0,
+          "stl": 1,
+          "blk": 0,
+          "oreb": 2,
+          "dreb": 1,
+          "pf": 0,
+          "pm": -1
+        }
+      },
+      {
+        "id": 58698677,
+        "name": "Luke Kennard",
+        "jersey": 8,
+        "s": {
+          "min": 18,
+          "pts": 6,
+          "fgm": 2,
+          "fga": 6,
+          "tpm": 2,
+          "tpa": 6,
+          "ftm": 0,
+          "fta": 0,
+          "reb": 2,
+          "ast": 1,
+          "tov": 0,
+          "stl": 0,
+          "blk": 0,
+          "oreb": 1,
+          "dreb": 1,
+          "pf": 4,
+          "pm": 15
+        }
+      },
+      {
+        "id": 64177097,
+        "name": "Jordan Goodwin",
+        "jersey": 23,
+        "s": {
+          "min": 10,
+          "pts": 4,
+          "fgm": 2,
+          "fga": 3,
+          "tpm": 0,
+          "tpa": 1,
+          "ftm": 0,
+          "fta": 0,
+          "reb": 2,
+          "ast": 2,
+          "tov": 1,
+          "stl": 1,
+          "blk": 0,
+          "oreb": 0,
+          "dreb": 2,
+          "pf": 2,
+          "pm": -2
+        }
+      },
+      {
+        "id": 64179842,
+        "name": "Collin Gillespie",
+        "jersey": 12,
+        "s": {
+          "min": 24,
+          "pts": 3,
+          "fgm": 1,
+          "fga": 8,
+          "tpm": 1,
+          "tpa": 6,
+          "ftm": 0,
+          "fta": 0,
+          "reb": 1,
+          "ast": 2,
+          "tov": 0,
+          "stl": 2,
+          "blk": 0,
+          "oreb": 1,
+          "dreb": 0,
+          "pf": 3,
+          "pm": 4
+        }
+      },
+      {
+        "id": 75630362,
+        "name": "Koa Peat",
+        "jersey": 18,
+        "s": {
+          "min": 0,
+          "pts": 0,
+          "fgm": 0,
+          "fga": 0,
+          "tpm": 0,
+          "tpa": 0,
+          "ftm": 0,
+          "fta": 0,
+          "reb": 0,
+          "ast": 0,
+          "tov": 0,
+          "stl": 0,
+          "blk": 0,
+          "oreb": 0,
+          "dreb": 0,
+          "pf": 0,
+          "pm": 0
+        }
+      },
+      {
+        "id": 76590722,
+        "name": "Rasheer Fleming",
+        "jersey": 20,
+        "s": {
+          "min": 0,
+          "pts": 0,
+          "fgm": 0,
+          "fga": 0,
+          "tpm": 0,
+          "tpa": 0,
+          "ftm": 0,
+          "fta": 0,
+          "reb": 0,
+          "ast": 0,
+          "tov": 0,
+          "stl": 0,
+          "blk": 0,
+          "oreb": 0,
+          "dreb": 0,
+          "pf": 0,
+          "pm": 0
+        }
+      },
+      {
+        "id": 64204742,
+        "name": "Jamaree Bouyea",
+        "jersey": 17,
+        "s": {
+          "min": 0,
+          "pts": 0,
+          "fgm": 0,
+          "fga": 0,
+          "tpm": 0,
+          "tpa": 0,
+          "ftm": 0,
+          "fta": 0,
+          "reb": 0,
+          "ast": 0,
+          "tov": 0,
+          "stl": 0,
+          "blk": 0,
+          "oreb": 0,
+          "dreb": 0,
+          "pf": 0,
+          "pm": 0
+        }
+      }
+    ]
+  },
+  "lineup": {
+    "43": [
+      {
+        "id": 99902,
+        "name": "Draymond Green",
+        "jersey": 23,
+        "position": "Forward",
+        "pos": "F",
+        "starter": true
+      },
+      {
+        "id": 77637122,
+        "name": "Yaxel Lendeborg",
+        "jersey": 1,
+        "position": "Guard",
+        "pos": "G",
+        "starter": true
+      },
+      {
+        "id": 60692,
+        "name": "Stephen Curry",
+        "jersey": 30,
+        "position": "Center",
+        "pos": "C",
+        "starter": true
+      },
+      {
+        "id": 70638137,
+        "name": "Brandin Podziemski",
+        "jersey": 2,
+        "position": "Center",
+        "pos": "C",
+        "starter": true
+      },
+      {
+        "id": 73459997,
+        "name": "Will Richard",
+        "jersey": 3,
+        "position": "Center",
+        "pos": "C",
+        "starter": true
+      },
+      {
+        "id": 44865602,
+        "name": "Georges Niang",
+        "jersey": 32,
+        "position": "Forward",
+        "pos": "F",
+        "starter": false
+      },
+      {
+        "id": 70552007,
+        "name": "Graham Ike",
+        "jersey": 45,
+        "position": "Center",
+        "pos": "C",
+        "starter": false
+      },
+      {
+        "id": 65969357,
+        "name": "Charles Bassey",
+        "jersey": 28,
+        "position": "Center",
+        "pos": "C",
+        "starter": false
+      },
+      {
+        "id": 47024612,
+        "name": "Gary Payton II",
+        "jersey": null,
+        "position": "Forward",
+        "pos": "F",
+        "starter": false
+      },
+      {
+        "id": 60997607,
+        "name": "De'Anthony Melton",
+        "jersey": 8,
+        "position": "Guard",
+        "pos": "G",
+        "starter": false
+      },
+      {
+        "id": 66498302,
+        "name": "LJ Cryer",
+        "jersey": 18,
+        "position": "Forward",
+        "pos": "F",
+        "starter": false
+      },
+      {
+        "id": 73462802,
+        "name": "Malevy Leons",
+        "jersey": 33,
+        "position": "Forward",
+        "pos": "F",
+        "starter": false
+      },
+      {
+        "id": 65956667,
+        "name": "Brandon Williams",
+        "jersey": 12,
+        "position": "Guard",
+        "pos": "G",
+        "starter": false
+      }
+    ],
+    "46": [
+      {
+        "id": 47333957,
+        "name": "Dillon Brooks",
+        "jersey": 3,
+        "position": "Forward",
+        "pos": "F",
+        "starter": true
+      },
+      {
+        "id": 60996812,
+        "name": "Miles Bridges",
+        "jersey": 22,
+        "position": "Guard",
+        "pos": "G",
+        "starter": true
+      },
+      {
+        "id": 78056342,
+        "name": "Khaman Maluach",
+        "jersey": 10,
+        "position": "Center",
+        "pos": "C",
+        "starter": true
+      },
+      {
+        "id": 47043962,
+        "name": "Devin Booker",
+        "jersey": 15,
+        "position": "Forward",
+        "pos": "F",
+        "starter": true
+      },
+      {
+        "id": 66559727,
+        "name": "Jalen Green",
+        "jersey": 4,
+        "position": "Center",
+        "pos": "C",
+        "starter": true
+      },
+      {
+        "id": 69016412,
+        "name": "Oso Ighodaro",
+        "jersey": 11,
+        "position": "Guard",
+        "pos": "G",
+        "starter": false
+      },
+      {
+        "id": 73331942,
+        "name": "Ryan Dunn",
+        "jersey": null,
+        "position": "Guard",
+        "pos": "G",
+        "starter": false
+      },
+      {
+        "id": 58698677,
+        "name": "Luke Kennard",
+        "jersey": 8,
+        "position": "Guard",
+        "pos": "G",
+        "starter": false
+      },
+      {
+        "id": 64177097,
+        "name": "Jordan Goodwin",
+        "jersey": 23,
+        "position": "Center",
+        "pos": "C",
+        "starter": false
+      },
+      {
+        "id": 64179842,
+        "name": "Collin Gillespie",
+        "jersey": 12,
+        "position": "Forward",
+        "pos": "F",
+        "starter": false
+      },
+      {
+        "id": 75630362,
+        "name": "Koa Peat",
+        "jersey": 18,
+        "position": "Forward",
+        "pos": "F",
+        "starter": false
+      },
+      {
+        "id": 76590722,
+        "name": "Rasheer Fleming",
+        "jersey": 20,
+        "position": "Forward",
+        "pos": "F",
+        "starter": false
+      },
+      {
+        "id": 64204742,
+        "name": "Jamaree Bouyea",
+        "jersey": 17,
+        "position": "Guard",
+        "pos": "G",
+        "starter": false
+      }
+    ]
+  }
+}

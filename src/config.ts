@@ -45,9 +45,17 @@ export const DASHBOARD: { aspect: string; clickToLoad: boolean; pages: Dashboard
   clickToLoad: true,
   pages: [
     {
+      slug: 'salarycap',
+      label: 'Salary Cap',
+      title: 'Salary Cap',
+      description: 'Key numbers for the season at a glance.',
+      embedUrl: 'https://datastudio.google.com/embed/reporting/b45fbae3-e63c-4b8a-8e30-19b77df04d33/page/TrD4F',
+      openUrl: 'https://datastudio.google.com/reporting/b45fbae3-e63c-4b8a-8e30-19b77df04d33/page/TrD4F',
+    },
+    {
       slug: 'overview',
       label: 'Overview',
-      title: 'Season overview',
+      title: 'Season Overview',
       description: 'Key numbers for the season at a glance.',
       embedUrl: 'https://datastudio.google.com/embed/reporting/b45fbae3-e63c-4b8a-8e30-19b77df04d33/page/p_3ugrjrc55d',
       openUrl: 'https://datastudio.google.com/reporting/b45fbae3-e63c-4b8a-8e30-19b77df04d33',
@@ -55,7 +63,7 @@ export const DASHBOARD: { aspect: string; clickToLoad: boolean; pages: Dashboard
     {
       slug: 'shooting',
       label: 'Shooting',
-      title: 'Write your title here',
+      title: 'Shooting',
       description: 'One line about what this dashboard shows.',
       embedUrl: 'https://datastudio.google.com/embed/reporting/b45fbae3-e63c-4b8a-8e30-19b77df04d33/page/p_pvoqwunj6d',
       openUrl: 'https://datastudio.google.com/reporting/b45fbae3-e63c-4b8a-8e30-19b77df04d33/page/p_pvoqwunj6d',
@@ -63,10 +71,42 @@ export const DASHBOARD: { aspect: string; clickToLoad: boolean; pages: Dashboard
     {
       slug: 'rebound',
       label: 'Rebound',
-      title: 'Write your title here',
+      title: 'Rebound',
       description: 'One line about what this dashboard shows.',
       embedUrl: 'https://datastudio.google.com/embed/reporting/b45fbae3-e63c-4b8a-8e30-19b77df04d33/page/p_5oddh4gh6d',
       openUrl: 'https://datastudio.google.com/reporting/b45fbae3-e63c-4b8a-8e30-19b77df04d33/page/p_5oddh4gh6d',
+    },
+    {
+      slug: 'defense',
+      label: 'Defense',
+      title: 'Defense',
+      description: 'One line about what this dashboard shows.',
+      embedUrl: 'https://datastudio.google.com/embed/reporting/b45fbae3-e63c-4b8a-8e30-19b77df04d33/page/p_nme70vmj6d',
+      openUrl: 'https://datastudio.google.com/reporting/b45fbae3-e63c-4b8a-8e30-19b77df04d33/page/p_nme70vmj6d',
+    },
+    {
+      slug: 'fieldgoals',
+      label: 'Field-Goals',
+      title: 'Field Goals',
+      description: 'One line about what this dashboard shows.',
+      embedUrl: 'https://datastudio.google.com/embed/reporting/b45fbae3-e63c-4b8a-8e30-19b77df04d33/page/p_d96vb8my8d',
+      openUrl: 'https://datastudio.google.com/reporting/b45fbae3-e63c-4b8a-8e30-19b77df04d33/page/p_d96vb8my8d',
+    },
+    {
+      slug: '3points',
+      label: '3-Points',
+      title: '3 Points',
+      description: 'One line about what this dashboard shows.',
+      embedUrl: 'https://datastudio.google.com/embed/reporting/b45fbae3-e63c-4b8a-8e30-19b77df04d33/page/p_4s32d8my8d',
+      openUrl: 'https://datastudio.google.com/reporting/b45fbae3-e63c-4b8a-8e30-19b77df04d33/page/p_4s32d8my8d',
+    },
+    {
+      slug: 'freethrows',
+      label: 'Free-Throws',
+      title: 'Free Throws',
+      description: 'One line about what this dashboard shows.',
+      embedUrl: 'https://datastudio.google.com/embed/reporting/b45fbae3-e63c-4b8a-8e30-19b77df04d33/page/p_81mwf8my8d',
+      openUrl: 'https://datastudio.google.com/reporting/b45fbae3-e63c-4b8a-8e30-19b77df04d33/page/p_81mwf8my8d',
     },
     // Copy this block for each new dashboard, then fill it in.
     // Leave it commented out until its links are ready, or visitors will see a dead tab.

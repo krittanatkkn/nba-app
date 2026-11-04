@@ -12,7 +12,9 @@
     "astro": "astro",
     "generate-types": "wrangler types",
     "sync": "node --env-file=.env scripts/sync.mjs",
-    "archive": "node scripts/archive.mjs"
+    "archive": "node scripts/archive.mjs",
+    "validate": "node scripts/validate.mjs",
+    "check:links": "node scripts/check-links.mjs"
   },
   "dependencies": {
     "@astrojs/cloudflare": "^14.4.3",
