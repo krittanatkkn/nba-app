@@ -34,6 +34,7 @@ const checked = new Map();
 for (const page of pages) {
   const html = await readFile(page, 'utf8');
   const rel = relative(outDir, page);
+  if (/write your title here/i.test(html)) errors.push(`${rel}: still contains the placeholder title`);
 
   const title = html.match(/<title>([^<]*)<\/title>/)?.[1]?.trim();
   if (!title) errors.push(`${rel}: missing <title>`);
