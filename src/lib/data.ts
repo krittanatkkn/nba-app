@@ -8,9 +8,18 @@ import type { Game, StandingTable, RosterPlayer, PlayerStats, PlayerSeason, Meta
 
 export const schedule = (scheduleJson as unknown as Game[]).slice().sort((a, b) => a.date.localeCompare(b.date));
 export const standings = standingsJson as unknown as StandingTable[];
+const jerseyNum = (j: string | number | null) => {
+  const n = parseInt(String(j ?? ''), 10);
+  return Number.isFinite(n) ? n : 999; // players with no number go last
+};
+
 export const roster = (rosterJson as unknown as RosterPlayer[])
   .slice()
-  .sort((a, b) => (Number(a.jersey) || 999) - (Number(b.jersey) || 999));
+  .sort((a, b) => jerseyNum(a.jersey) - jerseyNum(b.jersey));
+
+/** Shows #0 and #00 correctly; only a truly missing number becomes a dash. */
+export const fmtJersey = (j: string | number | null) =>
+  j === null || j === undefined || j === '' ? '–' : String(j);
 export const playerStats = statsJson as unknown as PlayerStats;
 export const meta = metaJson as unknown as Meta;
 

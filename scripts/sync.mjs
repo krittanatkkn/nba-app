@@ -164,6 +164,18 @@ function buildRoster(games, details) {
       map.set(p.id, { id: p.id, name: p.name, jersey: p.jersey, position: p.position, pos: p.pos, lastSeen: g.date });
     }
   }
+    // Fill missing jersey numbers: first from box scores, then from manual overrides
+  const missing = (p) => p.jersey === null || p.jersey === undefined || p.jersey === '';
+  for (const g of recent) {
+    for (const b of details.get(g.id)?.box?.[TEAM] ?? []) {
+      const p = map.get(b.id);
+      if (p && missing(p) && b.jersey !== null && b.jersey !== undefined && b.jersey !== '') p.jersey = b.jersey;
+    }
+  }
+  for (const [id, jersey] of Object.entries(CONFIG.JERSEY_OVERRIDES ?? {})) {
+    const p = map.get(Number(id));
+    if (p && missing(p)) p.jersey = String(jersey);
+  }
   return [...map.values()].sort((a, b) => a.name.localeCompare(b.name));
 }
 

@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import PageHeader from '../components/PageHeader.astro';
 import Notice from '../components/Notice.astro';
-import { roster } from '../lib/data';
+import { roster, fmtJersey } from '../lib/data';
 ---
 <Base title="Roster" description="Current Golden State Warriors roster.">
   <PageHeader title="Roster" subtitle="Players listed in the team’s most recent games." />
@@ -14,7 +14,7 @@ import { roster } from '../lib/data';
       {roster.map((p) => (
         <li>
           <a href={`/players/${p.id}`} class="card flex items-center gap-4 no-underline hover:bg-surface2">
-            <span class="w-16 text-center font-display text-4xl text-accent">#{p.jersey ?? '–'}</span>
+            <span class="w-16 text-center font-display text-4xl text-accent">#{fmtJersey(p.jersey)}</span>
             <span>
               <span class="block text-lg font-semibold text-ink">{p.name}</span>
               <span class="block text-sm text-muted">{p.position ?? 'Position not listed'}</span>
