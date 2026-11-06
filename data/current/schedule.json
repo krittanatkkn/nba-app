@@ -422,11 +422,11 @@
   {
     "id": 1552499,
     "date": "2026-11-06T03:00:00.000Z",
-    "status": "other",
-    "statusText": "In progress",
+    "status": "final",
+    "statusText": "Finished",
     "phase": "regular",
-    "period": 2,
-    "clock": 40.4,
+    "period": 4,
+    "clock": 0,
     "home": {
       "id": 43,
       "name": "Golden State Warriors",
@@ -439,14 +439,18 @@
       "short": "Heat",
       "abbr": "MIA"
     },
-    "homeScore": 53,
-    "awayScore": 53,
+    "homeScore": 120,
+    "awayScore": 100,
     "homeQuarters": [
       26,
-      27
+      27,
+      38,
+      29
     ],
     "awayQuarters": [
       29,
+      24,
+      23,
       24
     ]
   },

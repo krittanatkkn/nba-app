@@ -3,33 +3,33 @@
     "id": 49262,
     "name": "Al Horford",
     "jersey": 20,
-    "position": "Forward",
-    "pos": "F",
-    "lastSeen": "2026-11-02T01:30:00.000Z"
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-11-06T03:00:00.000Z"
   },
   {
     "id": 70638137,
     "name": "Brandin Podziemski",
     "jersey": 2,
-    "position": "Center",
-    "pos": "C",
-    "lastSeen": "2026-11-03T03:00:00.000Z"
+    "position": "Forward",
+    "pos": "F",
+    "lastSeen": "2026-11-06T03:00:00.000Z"
   },
   {
     "id": 65956667,
     "name": "Brandon Williams",
     "jersey": 12,
-    "position": "Guard",
-    "pos": "G",
-    "lastSeen": "2026-11-03T03:00:00.000Z"
+    "position": "Center",
+    "pos": "C",
+    "lastSeen": "2026-11-06T03:00:00.000Z"
   },
   {
     "id": 65969357,
     "name": "Charles Bassey",
     "jersey": 28,
-    "position": "Center",
-    "pos": "C",
-    "lastSeen": "2026-11-03T03:00:00.000Z"
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-11-06T03:00:00.000Z"
   },
   {
     "id": 60997607,
@@ -37,7 +37,7 @@
     "jersey": 8,
     "position": "Guard",
     "pos": "G",
-    "lastSeen": "2026-11-03T03:00:00.000Z"
+    "lastSeen": "2026-11-06T03:00:00.000Z"
   },
   {
     "id": 99902,
@@ -45,7 +45,7 @@
     "jersey": 23,
     "position": "Forward",
     "pos": "F",
-    "lastSeen": "2026-11-03T03:00:00.000Z"
+    "lastSeen": "2026-11-06T03:00:00.000Z"
   },
   {
     "id": 47024612,
@@ -53,23 +53,23 @@
     "jersey": 0,
     "position": "Forward",
     "pos": "F",
-    "lastSeen": "2026-11-03T03:00:00.000Z"
+    "lastSeen": "2026-11-06T03:00:00.000Z"
   },
   {
     "id": 44865602,
     "name": "Georges Niang",
     "jersey": 32,
-    "position": "Forward",
-    "pos": "F",
-    "lastSeen": "2026-11-03T03:00:00.000Z"
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-11-06T03:00:00.000Z"
   },
   {
     "id": 70552007,
     "name": "Graham Ike",
     "jersey": 45,
-    "position": "Center",
-    "pos": "C",
-    "lastSeen": "2026-11-03T03:00:00.000Z"
+    "position": "Forward",
+    "pos": "F",
+    "lastSeen": "2026-11-06T03:00:00.000Z"
   },
   {
     "id": 74964107,
@@ -83,9 +83,9 @@
     "id": 66498302,
     "name": "LJ Cryer",
     "jersey": 18,
-    "position": "Forward",
-    "pos": "F",
-    "lastSeen": "2026-11-03T03:00:00.000Z"
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-11-06T03:00:00.000Z"
   },
   {
     "id": 73462802,
@@ -93,23 +93,23 @@
     "jersey": 33,
     "position": "Forward",
     "pos": "F",
-    "lastSeen": "2026-11-03T03:00:00.000Z"
+    "lastSeen": "2026-11-06T03:00:00.000Z"
   },
   {
     "id": 60692,
     "name": "Stephen Curry",
     "jersey": 30,
-    "position": "Center",
-    "pos": "C",
-    "lastSeen": "2026-11-03T03:00:00.000Z"
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-11-06T03:00:00.000Z"
   },
   {
     "id": 73459997,
     "name": "Will Richard",
     "jersey": 3,
-    "position": "Center",
-    "pos": "C",
-    "lastSeen": "2026-11-03T03:00:00.000Z"
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-11-06T03:00:00.000Z"
   },
   {
     "id": 77637122,
@@ -117,6 +117,6 @@
     "jersey": 1,
     "position": "Guard",
     "pos": "G",
-    "lastSeen": "2026-11-03T03:00:00.000Z"
+    "lastSeen": "2026-11-06T03:00:00.000Z"
   }
 ]
