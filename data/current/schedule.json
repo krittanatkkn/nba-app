@@ -426,7 +426,7 @@
     "statusText": "Finished",
     "phase": "regular",
     "period": 4,
-    "clock": 0,
+    "clock": 720,
     "home": {
       "id": 43,
       "name": "Golden State Warriors",
