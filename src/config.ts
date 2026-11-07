@@ -42,7 +42,7 @@ export interface DashboardPage {
 
 export const DASHBOARD: { aspect: string; clickToLoad: boolean; pages: DashboardPage[] } = {
   aspect: '4 / 3',
-  clickToLoad: true,
+  clickToLoad: false,
   pages: [
     {
       slug: 'salarycap',
