@@ -457,11 +457,11 @@
   {
     "id": 1555961,
     "date": "2026-11-08T01:30:00.000Z",
-    "status": "scheduled",
-    "statusText": "Scheduled",
+    "status": "other",
+    "statusText": "In progress",
     "phase": "regular",
-    "period": 0,
-    "clock": 0,
+    "period": 5,
+    "clock": 292,
     "home": {
       "id": 43,
       "name": "Golden State Warriors",
@@ -474,10 +474,22 @@
       "short": "Magic",
       "abbr": "ORL"
     },
-    "homeScore": null,
-    "awayScore": null,
-    "homeQuarters": [],
-    "awayQuarters": []
+    "homeScore": 112,
+    "awayScore": 110,
+    "homeQuarters": [
+      31,
+      26,
+      20,
+      33,
+      2
+    ],
+    "awayQuarters": [
+      19,
+      22,
+      37,
+      32,
+      0
+    ]
   },
   {
     "id": 1558013,
