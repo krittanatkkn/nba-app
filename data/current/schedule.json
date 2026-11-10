@@ -494,11 +494,11 @@
   {
     "id": 1558013,
     "date": "2026-11-10T03:00:00.000Z",
-    "status": "scheduled",
-    "statusText": "Scheduled",
+    "status": "other",
+    "statusText": "In progress",
     "phase": "regular",
-    "period": 0,
-    "clock": 0,
+    "period": 2,
+    "clock": 17.3,
     "home": {
       "id": 43,
       "name": "Golden State Warriors",
@@ -511,10 +511,16 @@
       "short": "Pelicans",
       "abbr": "NO"
     },
-    "homeScore": null,
-    "awayScore": null,
-    "homeQuarters": [],
-    "awayQuarters": []
+    "homeScore": 72,
+    "awayScore": 43,
+    "homeQuarters": [
+      35,
+      37
+    ],
+    "awayQuarters": [
+      20,
+      23
+    ]
   },
   {
     "id": 1560244,
