@@ -529,11 +529,11 @@
   {
     "id": 1560244,
     "date": "2026-11-12T02:30:00.000Z",
-    "status": "scheduled",
-    "statusText": "Scheduled",
+    "status": "other",
+    "statusText": "In progress",
     "phase": "regular",
-    "period": 0,
-    "clock": 0,
+    "period": 3,
+    "clock": 386,
     "home": {
       "id": 28,
       "name": "Houston Rockets",
@@ -546,10 +546,18 @@
       "short": "Warriors",
       "abbr": "GS"
     },
-    "homeScore": null,
-    "awayScore": null,
-    "homeQuarters": [],
-    "awayQuarters": []
+    "homeScore": 71,
+    "awayScore": 65,
+    "homeQuarters": [
+      35,
+      21,
+      15
+    ],
+    "awayQuarters": [
+      20,
+      28,
+      17
+    ]
   },
   {
     "id": 1567218,
