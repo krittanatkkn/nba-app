@@ -835,5 +835,30 @@
     "awayScore": null,
     "homeQuarters": [],
     "awayQuarters": []
+  },
+  {
+    "id": 1771342,
+    "date": "2026-12-17T00:00:00.000Z",
+    "status": "scheduled",
+    "statusText": "Scheduled",
+    "phase": "regular",
+    "period": 0,
+    "clock": 0,
+    "home": {
+      "id": 36,
+      "name": "Indiana Pacers",
+      "short": "Pacers",
+      "abbr": "IND"
+    },
+    "away": {
+      "id": 43,
+      "name": "Golden State Warriors",
+      "short": "Warriors",
+      "abbr": "GS"
+    },
+    "homeScore": null,
+    "awayScore": null,
+    "homeQuarters": [],
+    "awayQuarters": []
   }
 ]
