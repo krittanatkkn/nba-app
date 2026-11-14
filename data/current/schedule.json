@@ -564,10 +564,10 @@
   {
     "id": 1567218,
     "date": "2026-11-14T02:30:00.000Z",
-    "status": "scheduled",
-    "statusText": "Scheduled",
+    "status": "other",
+    "statusText": "Half time",
     "phase": "regular",
-    "period": 0,
+    "period": 2,
     "clock": 0,
     "home": {
       "id": 37,
@@ -581,10 +581,16 @@
       "short": "Warriors",
       "abbr": "GS"
     },
-    "homeScore": null,
-    "awayScore": null,
-    "homeQuarters": [],
-    "awayQuarters": []
+    "homeScore": 63,
+    "awayScore": 33,
+    "homeQuarters": [
+      38,
+      25
+    ],
+    "awayQuarters": [
+      14,
+      19
+    ]
   },
   {
     "id": 1573809,
