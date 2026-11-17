@@ -3,9 +3,9 @@
     "id": 49262,
     "name": "Al Horford",
     "jersey": 20,
-    "position": "Forward",
-    "pos": "F",
-    "lastSeen": "2026-11-14T02:30:00.000Z"
+    "position": "Center",
+    "pos": "C",
+    "lastSeen": "2026-11-17T01:00:00.000Z"
   },
   {
     "id": 70638137,
@@ -13,15 +13,7 @@
     "jersey": 2,
     "position": "Guard",
     "pos": "G",
-    "lastSeen": "2026-11-14T02:30:00.000Z"
-  },
-  {
-    "id": 65956667,
-    "name": "Brandon Williams",
-    "jersey": 12,
-    "position": "Center",
-    "pos": "C",
-    "lastSeen": "2026-11-10T03:00:00.000Z"
+    "lastSeen": "2026-11-17T01:00:00.000Z"
   },
   {
     "id": 65969357,
@@ -29,31 +21,31 @@
     "jersey": 28,
     "position": "Forward",
     "pos": "F",
-    "lastSeen": "2026-11-14T02:30:00.000Z"
+    "lastSeen": "2026-11-17T01:00:00.000Z"
   },
   {
     "id": 60997607,
     "name": "De'Anthony Melton",
     "jersey": 8,
-    "position": "Guard",
-    "pos": "G",
-    "lastSeen": "2026-11-14T02:30:00.000Z"
+    "position": "Forward",
+    "pos": "F",
+    "lastSeen": "2026-11-17T01:00:00.000Z"
   },
   {
     "id": 99902,
     "name": "Draymond Green",
     "jersey": 23,
-    "position": "Forward",
-    "pos": "F",
-    "lastSeen": "2026-11-14T02:30:00.000Z"
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-11-17T01:00:00.000Z"
   },
   {
     "id": 47024612,
     "name": "Gary Payton II",
     "jersey": 0,
-    "position": "Forward",
-    "pos": "F",
-    "lastSeen": "2026-11-14T02:30:00.000Z"
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-11-17T01:00:00.000Z"
   },
   {
     "id": 44865602,
@@ -61,7 +53,7 @@
     "jersey": 32,
     "position": "Forward",
     "pos": "F",
-    "lastSeen": "2026-11-14T02:30:00.000Z"
+    "lastSeen": "2026-11-17T01:00:00.000Z"
   },
   {
     "id": 70552007,
@@ -69,23 +61,23 @@
     "jersey": 45,
     "position": "Forward",
     "pos": "F",
-    "lastSeen": "2026-11-14T02:30:00.000Z"
+    "lastSeen": "2026-11-17T01:00:00.000Z"
   },
   {
     "id": 74964107,
     "name": "Gui Santos",
     "jersey": 15,
-    "position": "Forward",
-    "pos": "F",
-    "lastSeen": "2026-11-14T02:30:00.000Z"
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-11-17T01:00:00.000Z"
   },
   {
     "id": 66498302,
     "name": "LJ Cryer",
     "jersey": 18,
-    "position": "Forward",
-    "pos": "F",
-    "lastSeen": "2026-11-14T02:30:00.000Z"
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-11-17T01:00:00.000Z"
   },
   {
     "id": 73462802,
@@ -93,7 +85,7 @@
     "jersey": 33,
     "position": "Forward",
     "pos": "F",
-    "lastSeen": "2026-11-14T02:30:00.000Z"
+    "lastSeen": "2026-11-17T01:00:00.000Z"
   },
   {
     "id": 60692,
@@ -109,14 +101,14 @@
     "jersey": 3,
     "position": "Forward",
     "pos": "F",
-    "lastSeen": "2026-11-14T02:30:00.000Z"
+    "lastSeen": "2026-11-17T01:00:00.000Z"
   },
   {
     "id": 77637122,
     "name": "Yaxel Lendeborg",
     "jersey": 1,
-    "position": "Forward",
-    "pos": "F",
-    "lastSeen": "2026-11-14T02:30:00.000Z"
+    "position": "Center",
+    "pos": "C",
+    "lastSeen": "2026-11-17T01:00:00.000Z"
   }
 ]

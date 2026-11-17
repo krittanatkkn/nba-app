@@ -599,11 +599,11 @@
   {
     "id": 1573809,
     "date": "2026-11-17T01:00:00.000Z",
-    "status": "other",
-    "statusText": "In progress",
+    "status": "final",
+    "statusText": "Finished",
     "phase": "regular",
-    "period": 1,
-    "clock": 209,
+    "period": 4,
+    "clock": 0,
     "home": {
       "id": 64,
       "name": "New Orleans Pelicans",
@@ -616,13 +616,19 @@
       "short": "Warriors",
       "abbr": "GS"
     },
-    "homeScore": 25,
-    "awayScore": 5,
+    "homeScore": 115,
+    "awayScore": 94,
     "homeQuarters": [
-      25
+      35,
+      26,
+      32,
+      22
     ],
     "awayQuarters": [
-      5
+      11,
+      25,
+      29,
+      29
     ]
   },
   {
