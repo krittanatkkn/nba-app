@@ -603,7 +603,7 @@
     "statusText": "Finished",
     "phase": "regular",
     "period": 4,
-    "clock": 0,
+    "clock": 720,
     "home": {
       "id": 64,
       "name": "New Orleans Pelicans",
@@ -894,6 +894,31 @@
       "name": "Toronto Raptors",
       "short": "Raptors",
       "abbr": "TOR"
+    },
+    "away": {
+      "id": 43,
+      "name": "Golden State Warriors",
+      "short": "Warriors",
+      "abbr": "GS"
+    },
+    "homeScore": null,
+    "awayScore": null,
+    "homeQuarters": [],
+    "awayQuarters": []
+  },
+  {
+    "id": 1811901,
+    "date": "2026-12-21T01:00:00.000Z",
+    "status": "scheduled",
+    "statusText": "Scheduled",
+    "phase": "regular",
+    "period": 0,
+    "clock": 0,
+    "home": {
+      "id": 39,
+      "name": "Milwaukee Bucks",
+      "short": "Bucks",
+      "abbr": "MIL"
     },
     "away": {
       "id": 43,
