@@ -638,7 +638,7 @@
     "statusText": "Finished",
     "phase": "regular",
     "period": 4,
-    "clock": 0,
+    "clock": 720,
     "home": {
       "id": 40,
       "name": "Dallas Mavericks",
@@ -935,6 +935,31 @@
       "name": "Golden State Warriors",
       "short": "Warriors",
       "abbr": "GS"
+    },
+    "homeScore": null,
+    "awayScore": null,
+    "homeQuarters": [],
+    "awayQuarters": []
+  },
+  {
+    "id": 1834696,
+    "date": "2026-12-23T03:30:00.000Z",
+    "status": "scheduled",
+    "statusText": "Scheduled",
+    "phase": "regular",
+    "period": 0,
+    "clock": 0,
+    "home": {
+      "id": 43,
+      "name": "Golden State Warriors",
+      "short": "Warriors",
+      "abbr": "GS"
+    },
+    "away": {
+      "id": 40,
+      "name": "Dallas Mavericks",
+      "short": "Mavericks",
+      "abbr": "DAL"
     },
     "homeScore": null,
     "awayScore": null,
