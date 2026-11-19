@@ -634,11 +634,11 @@
   {
     "id": 1577345,
     "date": "2026-11-19T01:00:00.000Z",
-    "status": "other",
-    "statusText": "In progress",
+    "status": "final",
+    "statusText": "Finished",
     "phase": "regular",
-    "period": 1,
-    "clock": 163,
+    "period": 4,
+    "clock": 0,
     "home": {
       "id": 40,
       "name": "Dallas Mavericks",
@@ -651,13 +651,19 @@
       "short": "Warriors",
       "abbr": "GS"
     },
-    "homeScore": 27,
-    "awayScore": 12,
+    "homeScore": 116,
+    "awayScore": 94,
     "homeQuarters": [
-      27
+      35,
+      27,
+      30,
+      24
     ],
     "awayQuarters": [
-      12
+      25,
+      24,
+      23,
+      22
     ]
   },
   {
