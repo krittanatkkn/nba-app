@@ -669,11 +669,11 @@
   {
     "id": 1579763,
     "date": "2026-11-20T01:00:00.000Z",
-    "status": "scheduled",
-    "statusText": "Scheduled",
+    "status": "other",
+    "statusText": "In progress",
     "phase": "regular",
-    "period": 0,
-    "clock": 0,
+    "period": 1,
+    "clock": 273,
     "home": {
       "id": 42,
       "name": "Memphis Grizzlies",
@@ -686,10 +686,14 @@
       "short": "Warriors",
       "abbr": "GS"
     },
-    "homeScore": null,
-    "awayScore": null,
-    "homeQuarters": [],
-    "awayQuarters": []
+    "homeScore": 25,
+    "awayScore": 15,
+    "homeQuarters": [
+      25
+    ],
+    "awayQuarters": [
+      15
+    ]
   },
   {
     "id": 1583704,
