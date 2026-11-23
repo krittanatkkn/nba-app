@@ -704,10 +704,10 @@
   {
     "id": 1583704,
     "date": "2026-11-23T01:30:00.000Z",
-    "status": "scheduled",
-    "statusText": "Scheduled",
+    "status": "final",
+    "statusText": "Finished",
     "phase": "regular",
-    "period": 0,
+    "period": 4,
     "clock": 0,
     "home": {
       "id": 43,
@@ -721,10 +721,20 @@
       "short": "Celtics",
       "abbr": "BOS"
     },
-    "homeScore": null,
-    "awayScore": null,
-    "homeQuarters": [],
-    "awayQuarters": []
+    "homeScore": 88,
+    "awayScore": 87,
+    "homeQuarters": [
+      27,
+      17,
+      25,
+      19
+    ],
+    "awayQuarters": [
+      20,
+      22,
+      33,
+      12
+    ]
   },
   {
     "id": 1589809,
