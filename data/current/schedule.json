@@ -739,10 +739,10 @@
   {
     "id": 1589809,
     "date": "2026-11-26T03:00:00.000Z",
-    "status": "other",
-    "statusText": "Half time",
+    "status": "final",
+    "statusText": "Finished",
     "phase": "regular",
-    "period": 2,
+    "period": 4,
     "clock": 0,
     "home": {
       "id": 43,
@@ -756,15 +756,19 @@
       "short": "Kings",
       "abbr": "SAC"
     },
-    "homeScore": 72,
-    "awayScore": 53,
+    "homeScore": 129,
+    "awayScore": 110,
     "homeQuarters": [
       44,
+      28,
+      29,
       28
     ],
     "awayQuarters": [
       19,
-      34
+      34,
+      36,
+      21
     ]
   },
   {
