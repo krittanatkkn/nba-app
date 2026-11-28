@@ -778,7 +778,7 @@
     "statusText": "Finished",
     "phase": "regular",
     "period": 4,
-    "clock": 0,
+    "clock": 720,
     "home": {
       "id": 31,
       "name": "Portland Trail Blazers",
@@ -850,6 +850,56 @@
       "name": "Utah Jazz",
       "short": "Jazz",
       "abbr": "UTAH"
+    },
+    "homeScore": null,
+    "awayScore": null,
+    "homeQuarters": [],
+    "awayQuarters": []
+  },
+  {
+    "id": 1913919,
+    "date": "2026-12-08T01:00:00.000Z",
+    "status": "scheduled",
+    "statusText": "Scheduled",
+    "phase": "regular",
+    "period": 0,
+    "clock": 0,
+    "home": {
+      "id": 64,
+      "name": "New Orleans Pelicans",
+      "short": "Pelicans",
+      "abbr": "NO"
+    },
+    "away": {
+      "id": 43,
+      "name": "Golden State Warriors",
+      "short": "Warriors",
+      "abbr": "GS"
+    },
+    "homeScore": null,
+    "awayScore": null,
+    "homeQuarters": [],
+    "awayQuarters": []
+  },
+  {
+    "id": 1913927,
+    "date": "2026-12-11T03:00:00.000Z",
+    "status": "scheduled",
+    "statusText": "Scheduled",
+    "phase": "regular",
+    "period": 0,
+    "clock": 0,
+    "home": {
+      "id": 43,
+      "name": "Golden State Warriors",
+      "short": "Warriors",
+      "abbr": "GS"
+    },
+    "away": {
+      "id": 3,
+      "name": "Denver Nuggets",
+      "short": "Nuggets",
+      "abbr": "DEN"
     },
     "homeScore": null,
     "awayScore": null,
