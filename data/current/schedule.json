@@ -774,11 +774,11 @@
   {
     "id": 1599951,
     "date": "2026-11-28T02:30:00.000Z",
-    "status": "scheduled",
-    "statusText": "Scheduled",
+    "status": "other",
+    "statusText": "In progress",
     "phase": "regular",
-    "period": 0,
-    "clock": 0,
+    "period": 3,
+    "clock": 310,
     "home": {
       "id": 31,
       "name": "Portland Trail Blazers",
@@ -791,10 +791,18 @@
       "short": "Warriors",
       "abbr": "GS"
     },
-    "homeScore": null,
-    "awayScore": null,
-    "homeQuarters": [],
-    "awayQuarters": []
+    "homeScore": 82,
+    "awayScore": 65,
+    "homeQuarters": [
+      37,
+      30,
+      15
+    ],
+    "awayQuarters": [
+      11,
+      33,
+      21
+    ]
   },
   {
     "id": 1608302,
