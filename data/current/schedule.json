@@ -1310,5 +1310,30 @@
     "awayScore": null,
     "homeQuarters": [],
     "awayQuarters": []
+  },
+  {
+    "id": 2012177,
+    "date": "2027-01-13T04:00:00.000Z",
+    "status": "scheduled",
+    "statusText": "Scheduled",
+    "phase": "regular",
+    "period": 0,
+    "clock": 0,
+    "home": {
+      "id": 43,
+      "name": "Golden State Warriors",
+      "short": "Warriors",
+      "abbr": "GS"
+    },
+    "away": {
+      "id": 32,
+      "name": "Sacramento Kings",
+      "short": "Kings",
+      "abbr": "SAC"
+    },
+    "homeScore": null,
+    "awayScore": null,
+    "homeQuarters": [],
+    "awayQuarters": []
   }
 ]
