@@ -5,31 +5,31 @@
     "jersey": 20,
     "position": "Guard",
     "pos": "G",
-    "lastSeen": "2026-12-08T01:00:00.000Z"
+    "lastSeen": "2026-12-11T03:00:00.000Z"
   },
   {
     "id": 32,
     "name": "Brandin Podziemski",
     "jersey": 2,
-    "position": "Guard",
-    "pos": "G",
-    "lastSeen": "2026-12-08T01:00:00.000Z"
+    "position": "Forward",
+    "pos": "F",
+    "lastSeen": "2026-12-11T03:00:00.000Z"
   },
   {
     "id": 39,
     "name": "Brandon Williams",
     "jersey": 12,
-    "position": "Guard",
-    "pos": "G",
-    "lastSeen": "2026-12-08T01:00:00.000Z"
+    "position": "Forward",
+    "pos": "F",
+    "lastSeen": "2026-12-11T03:00:00.000Z"
   },
   {
     "id": 36,
     "name": "Charles Bassey",
     "jersey": 28,
-    "position": "Center",
-    "pos": "C",
-    "lastSeen": "2026-12-08T01:00:00.000Z"
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-12-11T03:00:00.000Z"
   },
   {
     "id": 38,
@@ -37,31 +37,31 @@
     "jersey": 8,
     "position": "Guard",
     "pos": "G",
-    "lastSeen": "2026-12-08T01:00:00.000Z"
+    "lastSeen": "2026-12-11T03:00:00.000Z"
   },
   {
     "id": 28,
     "name": "Draymond Green",
     "jersey": 23,
-    "position": "Center",
-    "pos": "C",
-    "lastSeen": "2026-12-08T01:00:00.000Z"
+    "position": "Forward",
+    "pos": "F",
+    "lastSeen": "2026-12-11T03:00:00.000Z"
   },
   {
     "id": 37,
     "name": "Gary Payton II",
     "jersey": 0,
-    "position": "Guard",
-    "pos": "G",
-    "lastSeen": "2026-12-02T03:00:00.000Z"
+    "position": "Forward",
+    "pos": "F",
+    "lastSeen": "2026-12-11T03:00:00.000Z"
   },
   {
     "id": 33,
     "name": "Georges Niang",
     "jersey": 32,
-    "position": "Center",
-    "pos": "C",
-    "lastSeen": "2026-12-08T01:00:00.000Z"
+    "position": "Forward",
+    "pos": "F",
+    "lastSeen": "2026-12-11T03:00:00.000Z"
   },
   {
     "id": 407,
@@ -77,23 +77,23 @@
     "jersey": 15,
     "position": "Forward",
     "pos": "F",
-    "lastSeen": "2026-12-08T01:00:00.000Z"
+    "lastSeen": "2026-12-11T03:00:00.000Z"
   },
   {
     "id": 40,
     "name": "LJ Cryer",
     "jersey": 18,
-    "position": "Guard",
-    "pos": "G",
-    "lastSeen": "2026-12-08T01:00:00.000Z"
+    "position": "Forward",
+    "pos": "F",
+    "lastSeen": "2026-12-11T03:00:00.000Z"
   },
   {
     "id": 34,
     "name": "Malevy Leons",
     "jersey": 33,
-    "position": "Forward",
-    "pos": "F",
-    "lastSeen": "2026-12-08T01:00:00.000Z"
+    "position": "Guard",
+    "pos": "G",
+    "lastSeen": "2026-12-11T03:00:00.000Z"
   },
   {
     "id": 31,
@@ -101,15 +101,15 @@
     "jersey": 30,
     "position": "Forward",
     "pos": "F",
-    "lastSeen": "2026-12-08T01:00:00.000Z"
+    "lastSeen": "2026-12-11T03:00:00.000Z"
   },
   {
     "id": 41,
     "name": "Will Richard",
     "jersey": 3,
-    "position": "Center",
-    "pos": "C",
-    "lastSeen": "2026-12-08T01:00:00.000Z"
+    "position": "Forward",
+    "pos": "F",
+    "lastSeen": "2026-12-11T03:00:00.000Z"
   },
   {
     "id": 30,
@@ -117,6 +117,6 @@
     "jersey": 1,
     "position": "Forward",
     "pos": "F",
-    "lastSeen": "2026-12-08T01:00:00.000Z"
+    "lastSeen": "2026-12-11T03:00:00.000Z"
   }
 ]

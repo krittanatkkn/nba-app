@@ -914,10 +914,10 @@
   {
     "id": 1913927,
     "date": "2026-12-11T03:00:00.000Z",
-    "status": "scheduled",
-    "statusText": "Scheduled",
+    "status": "final",
+    "statusText": "Finished",
     "phase": "regular",
-    "period": 0,
+    "period": 4,
     "clock": 0,
     "home": {
       "id": 43,
@@ -931,10 +931,20 @@
       "short": "Nuggets",
       "abbr": "DEN"
     },
-    "homeScore": null,
-    "awayScore": null,
-    "homeQuarters": [],
-    "awayQuarters": []
+    "homeScore": 142,
+    "awayScore": 117,
+    "homeQuarters": [
+      35,
+      26,
+      38,
+      43
+    ],
+    "awayQuarters": [
+      26,
+      29,
+      31,
+      31
+    ]
   },
   {
     "id": 1724702,
