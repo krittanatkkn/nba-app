@@ -984,11 +984,11 @@
   {
     "id": 1754919,
     "date": "2026-12-15T01:00:00.000Z",
-    "status": "scheduled",
-    "statusText": "Scheduled",
+    "status": "final",
+    "statusText": "Finished",
     "phase": "regular",
-    "period": 0,
-    "clock": 0,
+    "period": 4,
+    "clock": 720,
     "home": {
       "id": 42,
       "name": "Memphis Grizzlies",
@@ -1001,10 +1001,20 @@
       "short": "Warriors",
       "abbr": "GS"
     },
-    "homeScore": null,
-    "awayScore": null,
-    "homeQuarters": [],
-    "awayQuarters": []
+    "homeScore": 135,
+    "awayScore": 129,
+    "homeQuarters": [
+      43,
+      24,
+      34,
+      34
+    ],
+    "awayQuarters": [
+      34,
+      29,
+      35,
+      31
+    ]
   },
   {
     "id": 1771342,
@@ -1394,6 +1404,31 @@
       "name": "Atlanta Hawks",
       "short": "Hawks",
       "abbr": "ATL"
+    },
+    "away": {
+      "id": 43,
+      "name": "Golden State Warriors",
+      "short": "Warriors",
+      "abbr": "GS"
+    },
+    "homeScore": null,
+    "awayScore": null,
+    "homeQuarters": [],
+    "awayQuarters": []
+  },
+  {
+    "id": 2052194,
+    "date": "2027-01-17T23:00:00.000Z",
+    "status": "scheduled",
+    "statusText": "Scheduled",
+    "phase": "regular",
+    "period": 0,
+    "clock": 0,
+    "home": {
+      "id": 1,
+      "name": "Miami Heat",
+      "short": "Heat",
+      "abbr": "MIA"
     },
     "away": {
       "id": 43,
