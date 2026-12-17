@@ -1023,7 +1023,7 @@
     "statusText": "Finished",
     "phase": "regular",
     "period": 4,
-    "clock": 0,
+    "clock": 720,
     "home": {
       "id": 36,
       "name": "Indiana Pacers",
@@ -1439,6 +1439,31 @@
       "name": "Miami Heat",
       "short": "Heat",
       "abbr": "MIA"
+    },
+    "away": {
+      "id": 43,
+      "name": "Golden State Warriors",
+      "short": "Warriors",
+      "abbr": "GS"
+    },
+    "homeScore": null,
+    "awayScore": null,
+    "homeQuarters": [],
+    "awayQuarters": []
+  },
+  {
+    "id": 2065663,
+    "date": "2027-01-20T00:00:00.000Z",
+    "status": "scheduled",
+    "statusText": "Scheduled",
+    "phase": "regular",
+    "period": 0,
+    "clock": 0,
+    "home": {
+      "id": 24,
+      "name": "Orlando Magic",
+      "short": "Magic",
+      "abbr": "ORL"
     },
     "away": {
       "id": 43,
