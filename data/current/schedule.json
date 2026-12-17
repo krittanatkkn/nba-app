@@ -1019,11 +1019,11 @@
   {
     "id": 1771342,
     "date": "2026-12-17T00:00:00.000Z",
-    "status": "other",
-    "statusText": "In progress",
+    "status": "final",
+    "statusText": "Finished",
     "phase": "regular",
-    "period": 1,
-    "clock": 672,
+    "period": 4,
+    "clock": 0,
     "home": {
       "id": 36,
       "name": "Indiana Pacers",
@@ -1036,13 +1036,19 @@
       "short": "Warriors",
       "abbr": "GS"
     },
-    "homeScore": 0,
-    "awayScore": 0,
+    "homeScore": 129,
+    "awayScore": 106,
     "homeQuarters": [
-      0
+      31,
+      32,
+      33,
+      33
     ],
     "awayQuarters": [
-      0
+      22,
+      31,
+      18,
+      35
     ]
   },
   {
