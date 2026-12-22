@@ -1545,5 +1545,30 @@
     "awayScore": null,
     "homeQuarters": [],
     "awayQuarters": []
+  },
+  {
+    "id": 2103098,
+    "date": "2027-01-25T01:30:00.000Z",
+    "status": "scheduled",
+    "statusText": "Scheduled",
+    "phase": "regular",
+    "period": 0,
+    "clock": 0,
+    "home": {
+      "id": 43,
+      "name": "Golden State Warriors",
+      "short": "Warriors",
+      "abbr": "GS"
+    },
+    "away": {
+      "id": 38,
+      "name": "Oklahoma City Thunder",
+      "short": "Thunder",
+      "abbr": "OKC"
+    },
+    "homeScore": null,
+    "awayScore": null,
+    "homeQuarters": [],
+    "awayQuarters": []
   }
 ]
