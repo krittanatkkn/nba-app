@@ -1590,5 +1590,30 @@
     "awayScore": null,
     "homeQuarters": [],
     "awayQuarters": []
+  },
+  {
+    "id": 2121636,
+    "date": "2027-01-28T03:00:00.000Z",
+    "status": "scheduled",
+    "statusText": "Scheduled",
+    "phase": "regular",
+    "period": 0,
+    "clock": 0,
+    "home": {
+      "id": 31,
+      "name": "Portland Trail Blazers",
+      "short": "Trail Blazers",
+      "abbr": "POR"
+    },
+    "away": {
+      "id": 43,
+      "name": "Golden State Warriors",
+      "short": "Warriors",
+      "abbr": "GS"
+    },
+    "homeScore": null,
+    "awayScore": null,
+    "homeQuarters": [],
+    "awayQuarters": []
   }
 ]
