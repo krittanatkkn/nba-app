@@ -2,8 +2,9 @@ name: Sync data
 
 on:
   schedule:
-    - cron: '17 */3 * * *'   # every 3 hours (UTC), at minute 17
-    - cron: '45 5,7 * * *'   # extra runs after US evening games finish
+    - cron: '45 7 * * *'
+    #- cron: '17 */3 * * *'   # every 3 hours (UTC), at minute 17
+    #- cron: '45 5,7 * * *'   # extra runs after US evening games finish
   workflow_dispatch:          # adds a "Run workflow" button on GitHub
 
 permissions:
