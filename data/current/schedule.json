@@ -1229,10 +1229,10 @@
   {
     "id": 1888239,
     "date": "2026-12-28T01:30:00.000Z",
-    "status": "scheduled",
-    "statusText": "Scheduled",
+    "status": "final",
+    "statusText": "Finished",
     "phase": "regular",
-    "period": 0,
+    "period": 4,
     "clock": 0,
     "home": {
       "id": 43,
@@ -1246,10 +1246,20 @@
       "short": "Timberwolves",
       "abbr": "MIN"
     },
-    "homeScore": null,
-    "awayScore": null,
-    "homeQuarters": [],
-    "awayQuarters": []
+    "homeScore": 105,
+    "awayScore": 104,
+    "homeQuarters": [
+      33,
+      22,
+      20,
+      30
+    ],
+    "awayQuarters": [
+      16,
+      32,
+      31,
+      25
+    ]
   },
   {
     "id": 1891078,
@@ -1645,6 +1655,31 @@
       "name": "Golden State Warriors",
       "short": "Warriors",
       "abbr": "GS"
+    },
+    "homeScore": null,
+    "awayScore": null,
+    "homeQuarters": [],
+    "awayQuarters": []
+  },
+  {
+    "id": 2133349,
+    "date": "2027-01-30T22:30:00.000Z",
+    "status": "scheduled",
+    "statusText": "Scheduled",
+    "phase": "regular",
+    "period": 0,
+    "clock": 0,
+    "home": {
+      "id": 43,
+      "name": "Golden State Warriors",
+      "short": "Warriors",
+      "abbr": "GS"
+    },
+    "away": {
+      "id": 37,
+      "name": "San Antonio Spurs",
+      "short": "Spurs",
+      "abbr": "SA"
     },
     "homeScore": null,
     "awayScore": null,
