@@ -1800,5 +1800,30 @@
     "awayScore": null,
     "homeQuarters": [],
     "awayQuarters": []
+  },
+  {
+    "id": 2187838,
+    "date": "2027-02-04T03:30:00.000Z",
+    "status": "scheduled",
+    "statusText": "Scheduled",
+    "phase": "regular",
+    "period": 0,
+    "clock": 0,
+    "home": {
+      "id": 30,
+      "name": "LA Clippers",
+      "short": "Clippers",
+      "abbr": "LAC"
+    },
+    "away": {
+      "id": 43,
+      "name": "Golden State Warriors",
+      "short": "Warriors",
+      "abbr": "GS"
+    },
+    "homeScore": null,
+    "awayScore": null,
+    "homeQuarters": [],
+    "awayQuarters": []
   }
 ]
